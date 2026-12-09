@@ -1,33 +1,56 @@
-# Cartscope
-Interactive Shopee Singapore market intelligence dashboard for product demand analysis and e-commerce opportunities.
+
+# Cartscope | Shopee Singapore Market Intelligence
+
+An interactive e-commerce analytics dashboard designed to help sellers identify product demand, analyse market trends and discover potential business opportunities within Shopee Singapore.
+
 ## Live Dashboard
-[Launch Interactive Dashboard](https://cartscope-sg.kaden-tan2005.chatgpt.site/)
 
-## Project Overview
-Cartscope is an AI-assisted e-commerce analytics dashboard designed to help entrepreneurs identify product demand, evaluate market trends and make data-driven selling decisions.
+[**Launch Cartscope Dashboard**](https://cartscope-sg.kaden-tan2005.chatgpt.site/)
 
-## Key Features
-- Weekly and monthly product rankings
-- Interactive sales visualisations
-- Product category analysis
-- Sales volume and market share analysis
-- Product watchlist
-- Scheduled daily data refresh
+## Project Objectives
 
-## Data Coverage
-- 6,288 tracked product listings
-- 31 tracked shops
-- Shopee Singapore marketplace
-- Scheduled refresh at 3:30 PM SGT daily
+- Analyse product demand and market trends.
+- Identify top-performing products and categories.
+- Support data-driven product selection.
+- Identify potential target consumer segments.
+- Help entrepreneurs make informed selling decisions.
+
+## Dashboard Features
+
+### 1. Market Overview
+
+Provides a consolidated view of the tracked Shopee Singapore catalogue, highlighting key market indicators, product categories and sales trends.
+
+![Market Overview](market-overview.png)
+
+### 2. Product Ranking
+
+Displays product rankings based on tracked sales metrics, allowing users to identify popular products and evaluate market demand.
+
+![Product Ranking](product-ranking.png)
+
+### 3. Product Research
+
+Enables sellers to explore potential product opportunities, evaluate competition and identify potential target audiences.
+
+![Product Research](product-research.png)
 
 ## Business Applications
-- Market research
-- Product opportunity identification
+
+- E-commerce market intelligence
 - Competitor analysis
+- Consumer segmentation
+- Product opportunity identification
 - Data-driven business decision-making
 
-## Data Limitations
-Rankings represent the tracked catalogue rather than the entire Shopee Singapore marketplace.
-
 ## Development
-Developed using ChatGPT Sites and AI-assisted development.
+
+- ChatGPT Sites
+- AI-assisted development
+- Interactive data visualisation
+- Automated data refresh
+- E-commerce data analytics
+
+## Data Limitations
+
+The dashboard covers a tracked subset of Shopee Singapore listings rather than the entire marketplace. Sales estimates and suggested consumer demographics should be treated as indicative insights rather than independently verified figures.
